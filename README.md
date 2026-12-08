@@ -111,8 +111,14 @@ Task endpoints require JWT authentication.
 
 ## Screenshots
 
-Screenshots of the application will be added here.
+### Dashboard
+![TaskFlow Dashboard](screenshots/dashboard.png)
 
+### My Tasks
+![TaskFlow My Tasks](screenshots/tasks.png)
+
+### Settings
+![TaskFlow Settings](screenshots/settings.png)
 ## Author
 
 **Sibinandhan Rajkumar**
