@@ -39,7 +39,7 @@ function App() {
       const endpoint = isLogin ? 'login' : 'register';
 
       const response = await fetch(
-        `http://localhost:5000/api/auth/${endpoint}`,
+        `https://taskflow-backend-uk8x.onrender.com/api/auth/${endpoint}`,
         {
           method: 'POST',
           headers: {

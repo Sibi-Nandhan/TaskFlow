@@ -77,7 +77,7 @@ const sortedTasks = [...filteredTasks].sort((a, b) => {
         const token = localStorage.getItem('taskflow_token');
 
         const response = await fetch(
-          'http://localhost:5000/api/tasks',
+          'https://taskflow-backend-uk8x.onrender.com/api/tasks',
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -112,7 +112,7 @@ const sortedTasks = [...filteredTasks].sort((a, b) => {
       const token = localStorage.getItem('taskflow_token');
 
       const response = await fetch(
-        'http://localhost:5000/api/tasks',
+        'https://taskflow-backend-uk8x.onrender.com/api/tasks',
         {
           method: 'POST',
           headers: {
@@ -161,7 +161,7 @@ const sortedTasks = [...filteredTasks].sort((a, b) => {
       const token = localStorage.getItem('taskflow_token');
 
       const response = await fetch(
-        `http://localhost:5000/api/tasks/${taskId}`,
+        `https://taskflow-backend-uk8x.onrender.com/api/tasks/${taskId}`,
         {
           method: 'PUT',
           headers: {
@@ -208,7 +208,7 @@ const sortedTasks = [...filteredTasks].sort((a, b) => {
       const token = localStorage.getItem('taskflow_token');
 
       const response = await fetch(
-        `http://localhost:5000/api/tasks/${taskId}`,
+        `https://taskflow-backend-uk8x.onrender.com/api/tasks/${taskId}`,
         {
           method: 'DELETE',
           headers: {
@@ -267,7 +267,7 @@ const sortedTasks = [...filteredTasks].sort((a, b) => {
       const token = localStorage.getItem('taskflow_token');
 
       const response = await fetch(
-        `http://localhost:5000/api/tasks/${editingTaskId}`,
+        `https://taskflow-backend-uk8x.onrender.com/api/tasks/${editingTaskId}`,
         {
           method: 'PUT',
           headers: {
